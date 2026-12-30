@@ -1,0 +1,22 @@
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/space-grotesk-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/space-grotesk-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/space-grotesk-latin-700-normal.woff2) format('woff2')}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#F7F6F2;-webkit-text-size-adjust:100%}
+a{color:#1F5E4B;text-decoration:none}a:hover{color:#163F33}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;letter-spacing:-0.02em}
+img,svg{max-width:100%}
+input,select,textarea,button{font:inherit;color:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid #7FC8AE;outline-offset:1px}
+@media (max-width: 720px){
+  h1{font-size:40px !important}
+  h2{font-size:30px !important}
+  nav{padding:16px 20px !important}
+  section,header>div,main{padding-left:20px !important;padding-right:20px !important}
+  .contact-form{grid-template-columns:1fr !important;padding:24px !important}
+  .contact-form label{grid-column:1 / -1}
+}
