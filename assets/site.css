@@ -20,3 +20,11 @@ input:focus,select:focus,textarea:focus{outline:2px solid #7FC8AE;outline-offset
   .contact-form{grid-template-columns:1fr !important;padding:24px !important}
   .contact-form label{grid-column:1 / -1}
 }
+.form-status{grid-column:1 / -1;font-size:15px;line-height:1.5;border-radius:8px}
+.form-status:empty{display:none}
+.form-status.ok{background:#E6F4EE;color:#163F33;padding:14px 16px}
+.form-status.err{background:#FBEAEA;color:#7A1F1F;padding:14px 16px}
+.form-status:focus{outline:none}
+#to-top{position:fixed;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;background:#0E1A2B;border:1px solid #2A3B52;color:#7FC8AE;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 4px 14px rgba(14,26,43,.25);opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s;z-index:50}
+#to-top.show{opacity:1;pointer-events:auto;transform:none}
+#to-top:hover{background:#16263B}

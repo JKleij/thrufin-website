@@ -21,7 +21,7 @@ Fonts (Inter and Space Grotesk, SIL Open Font License) are served from the site 
 
 ## Before going live
 
-1. **Photo:** replace `assets/img/jeroen.jpg` with your own photo (portrait, about 400 × 500 px, same file name).
+1. **Photo:** done (`assets/img/jeroen.jpg`, 400 × 500 px). To replace it, upload a new file with the same name.
 2. **Contact form:** done. The form sends to Formspree (form id xvkryoeo), which forwards to hello@thrufin.com.
 3. **Privacy statement and legal notice:** done, with your French EI details (SIREN, address, phone, VAT number).
 4. **LinkedIn:** once the company page exists, check that the link `https://www.linkedin.com/company/thrufin` in the footer of every page matches its address.
